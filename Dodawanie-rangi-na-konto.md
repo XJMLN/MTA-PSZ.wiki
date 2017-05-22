@@ -12,3 +12,9 @@ Logujemy się komendą:
 `/login <login> <hasło>`
 
 Aby nadać rangę dla konta, musimy wejść do pliku ACL i dodać nową linijkę.
+
+Poziomy zapisane w bazie danych, w tabeli z kontami to:
+1 - moderator
+2 - administrator
+3 - administrator ROOT
+4 - konsola
